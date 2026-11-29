@@ -30,7 +30,7 @@
       },
       "codex": {
         "interface": {
-          "displayName": "MCP Toolbox for Databases",
+          "displayName": "MCP Toolbox Devkit",
           "shortDescription": "Build applications with MCP Toolbox for Databases.",
           "developerName": "Google LLC",
           "category": "Database",
@@ -39,7 +39,9 @@
             "Write"
           ],
           "defaultPrompt": [
-            "You are a highly skilled database engineer. Your purpose is to help the developer author a tools.yaml configuration for MCP Toolbox for Databases, connect it to their data sources, and use the resulting tools throughout the software delivery cycle."
+            "Help me get started with MCP Toolbox for my database.",
+            "Write a tools.yaml with custom tools for my Postgres database.",
+            "Should I use prebuilt or custom tools for BigQuery?"
           ]
         }
       }

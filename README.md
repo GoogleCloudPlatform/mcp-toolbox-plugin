@@ -1,14 +1,13 @@
-# Gemini CLI Extension - MCP Toolbox
+# MCP Toolbox for Databases Plugin
 
 > [!NOTE]
-> This extension is currently in beta (pre-v1.0), and may see breaking changes until the first stable release (v1.0).
+> This plugin is currently in beta (pre-v1.0), and may see breaking changes until the first stable release (v1.0).
 
 Develop and query your custom tools using the power of natural language, directly
 from your command line through [MCP
 Toolbox](https://github.com/googleapis/mcp-toolbox). Go from an idea to a
 running, invocable tool in minutes, without ever leaving your terminal.
 
-Learn more about [Gemini CLI Extensions](https://github.com/google-gemini/gemini-cli/blob/main/docs/extensions/index.md).
 > [!IMPORTANT]
 > **We Want Your Feedback!**
 > Please share your thoughts with us by filling out our feedback [form][form]. 
@@ -16,7 +15,7 @@ Learn more about [Gemini CLI Extensions](https://github.com/google-gemini/gemini
 
 [form]: https://docs.google.com/forms/d/e/1FAIpQLSfEGmLR46iipyNTgwTmIDJqzkAwDPXxbocpXpUbHXydiN1RTw/viewform?usp=pp_url&entry.157487=mcp-toolbox
 
-## Why Use the MCP Toolbox Extension?
+## Why Use the MCP Toolbox Plugin?
 
 * **Reliable Custom Servers:** Quickly create a **custom MCP server** with tools designed to reliably return accurate results. This saves significant development time and cost by ensuring your agent gets precise data without extensive guidance or fine-tuning.
 * **Enterprise Data Awareness:** Instantly upgrade your developer environment by providing your agents with **enterprise-grade data awareness**. Connect your AI systems directly to your data sources for smarter, more relevant operations.
@@ -28,10 +27,10 @@ Learn more about [Gemini CLI Extensions](https://github.com/google-gemini/gemini
 Before you begin, ensure you have the following:
 
 * One of the supported agent harnesses, installed and authenticated:
-  * [Gemini CLI](https://github.com/google-gemini/gemini-cli) (v0.6.0+). See [Authentication](https://github.com/google-gemini/gemini-cli/tree/main?tab=readme-ov-file#-authentication-options).
+  * [Antigravity CLI](https://antigravity.google)
   * [Claude Code](https://code.claude.com)
   * [Codex](https://developers.openai.com/codex) (v0.150.0+)
-  * [Antigravity CLI](https://antigravity.google)
+  * [Gemini CLI](https://github.com/google-gemini/gemini-cli) (v0.6.0+). See [Authentication](https://github.com/google-gemini/gemini-cli/tree/main?tab=readme-ov-file#-authentication-options).
 * [Node.js](https://nodejs.org/) (the MCP server runs via `npx`).
 * Any required APIs and permissions for connecting to your database.
 
@@ -41,10 +40,10 @@ Before you begin, ensure you have the following:
 
 All harnesses use the same plugin; the MCP server runs via `npx` (no binary to download). Install with your harness of choice:
 
-**Gemini CLI**
+**Antigravity**
 
 ```bash
-gemini extensions install https://github.com/GoogleCloudPlatform/mcp-toolbox-plugin
+agy plugin install https://github.com/GoogleCloudPlatform/mcp-toolbox-plugin
 ```
 
 **Claude Code**
@@ -61,10 +60,10 @@ codex plugin marketplace add GoogleCloudPlatform/mcp-toolbox-plugin
 codex plugin add mcp-toolbox-devkit@mcp-toolbox-marketplace
 ```
 
-**Antigravity**
+**Gemini CLI**
 
 ```bash
-agy plugin install https://github.com/GoogleCloudPlatform/mcp-toolbox-plugin
+gemini extensions install https://github.com/GoogleCloudPlatform/mcp-toolbox-plugin
 ```
 
 ### Configuration
@@ -74,17 +73,9 @@ run your harness from.
 
 Ensure [Application Default Credentials](https://cloud.google.com/docs/authentication/gcloud) are available in your environment if connecting to Google Cloud services.
 
-### Start Gemini CLI
-
-To start the Gemini CLI, use the following command:
-
-```bash
-gemini
-```
-
 ## Usage
 
-Interact with your custom tools using natural language.
+Start your harness from the directory containing your `tools.yaml` and interact with your custom tools using natural language.
 
 ## Additional Extensions
 
