@@ -5,7 +5,7 @@
     "email": "senseai-eco@google.com"
   },
   "metadata": {
-    "description": "Connect, configure, and manage enterprise databases with MCP Toolbox prebuilt and custom tools."
+    "description": "Connect, configure, and manage enterprise databases with MCP Toolbox for Databases prebuilt and custom tools."
   },
   "plugins": [
     {

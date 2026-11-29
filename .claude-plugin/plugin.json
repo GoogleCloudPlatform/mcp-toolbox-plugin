@@ -11,11 +11,15 @@
   "license": "Apache-2.0",
   "keywords": [
     "mcp",
-    "toolbox",
+    "mcp-server",
+    "mcp-toolbox",
     "database",
-    "agent",
-    "llm",
-    "genai"
+    "google-cloud",
+    "bigquery",
+    "alloydb",
+    "cloud-sql",
+    "postgresql",
+    "spanner"
   ],
   "mcpServers": {
     "mcp_toolbox": {
