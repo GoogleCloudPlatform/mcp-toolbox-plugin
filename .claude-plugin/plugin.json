@@ -1,0 +1,36 @@
+{
+  "name": "mcp-toolbox-devkit",
+  "version": "0.7.1",
+  "description": "Build applications with MCP Toolbox for Databases.",
+  "author": {
+    "name": "Google LLC",
+    "email": "data-cloud-ai-integrations@google.com"
+  },
+  "homepage": "https://mcp-toolbox.dev",
+  "repository": "https://github.com/GoogleCloudPlatform/mcp-toolbox-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "mcp-toolbox",
+    "database",
+    "google-cloud",
+    "bigquery",
+    "alloydb",
+    "cloud-sql",
+    "postgresql",
+    "spanner"
+  ],
+  "mcpServers": {
+    "mcp_toolbox": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@toolbox-sdk/server@1.13.1",
+        "--stdio",
+        "--user-agent-metadata",
+        "plugin-claudecode"
+      ]
+    }
+  }
+}
