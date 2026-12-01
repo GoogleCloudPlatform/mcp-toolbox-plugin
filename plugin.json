@@ -5,7 +5,7 @@
   "description": "Build applications with MCP Toolbox for Databases.",
   "author": {
     "name": "Google LLC",
-    "email": "senseai-eco@google.com"
+    "email": "data-cloud-ai-integrations@google.com"
   },
   "homepage": "https://mcp-toolbox.dev",
   "repository": "https://github.com/GoogleCloudPlatform/mcp-toolbox-plugin",
